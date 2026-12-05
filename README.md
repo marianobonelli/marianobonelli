@@ -2,5 +2,12 @@
 
 [![LinkedIn Badge](https://img.shields.io/badge/-marianobonelli-gray?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mariano-francisco-bonelli/)
 
-Actualmente lidero el grupo DataLab en GeoAgro by TEK, enfocado en el procesamiento de datos espaciales y teledetección para mejorar la interpretación y toma de decisiones en el campo de la Agricultura de Precisión. Me encuentro próximo a graduarme como Ingeniero Agrónomo en la Facultad de Agronomía y Veterinaria de la UNRC.
+I lead the DataLab team at GeoAgro by TEK, working on spatial data processing and remote sensing to improve interpretation and decision-making in precision agriculture. I'm about to graduate as an Agronomist Engineer from the Faculty of Agronomy and Veterinary Medicine at UNRC (National University of Río Cuarto).
 
+#### Projects
+
+- **[geoagro-smooth](https://github.com/GeoagrobyTEK/geoagro-smooth)**: topology-preserving smoothing of polygonized classified rasters (yield maps, NDVI zones, prescriptions). Rust engine with Python and JavaScript packages. [Try it in your browser](https://geoagrobytek.github.io/geoagro-smooth/) · [PyPI](https://pypi.org/project/geoagro-smooth/) · [npm](https://www.npmjs.com/package/geoagro-smooth)
+
+#### Teaching
+
+- Introduction to Python courses, with all the course material public: [2023](https://github.com/marianobonelli/Introduccion_a_Python_2023) · [2024](https://github.com/marianobonelli/Introduccion_a_Python_2024) · [2025](https://github.com/marianobonelli/Introduccion_a_Python_2025)
